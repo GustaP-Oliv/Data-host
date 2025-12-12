@@ -1,0 +1,391 @@
+/*Geral*/
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    color: rgb(15, 1, 11);
+}
+
+p {
+    color: rgb(37, 9, 37);
+}
+
+/*navbar*/
+.navbar-container {
+    width: 100%;
+    height: 80px;
+    background-color: rgb(34, 0, 66);
+    padding: 10 2rem;
+}
+
+.nav {
+    position: relative;
+}
+
+.logo {
+    margin-top: 10px;
+    width: 120px;
+}
+
+.navbar-items {
+    position: absolute;
+    right: 0;
+    height: 80px;
+    line-height: 80px;
+    margin: 0;
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.navbar-items li {
+    display: inline-block;
+    text-transform: uppercase;
+    margin-left: 25px;
+}
+
+.navbar-items a {
+    color: rgb(225, 238, 250);
+    text-decoration: none;
+    transition: 0.7s;
+}
+
+.navbar-items a:hover {
+    color: rgb(49, 240, 24);
+}
+
+.default-btn {
+    padding: 15px 20px;
+    background-color: #189414;
+    border-radius: 5px;
+}
+
+.navbar-items .default-btn:hover {
+    background-color: #2fe60b;
+    color: #fff;
+}
+
+/*main banner*/
+
+.main-banner {
+    background-image: url("../img/host-wallp.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 10rem 0;
+}
+
+
+
+.main-banner h1, .main-banner p {
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+    text-shadow: #000 3px 2px 3px;
+}
+
+.main-banner h1 {
+    font-size: 50px;
+}
+
+.main-banner p {
+    font-size: 30px;
+}
+
+/*services*/
+
+.services-container {
+    padding: 5rem 0;
+}
+
+.services-container ul {
+    display: flex;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.services-container li {
+    flex: 1 1 200px;
+    list-style: none;
+    text-align: center;
+    padding: 20px;
+}
+
+.fas {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.fa-rocket {
+    color:#ff0000;
+}
+
+.fa-shield-alt {
+    color: rgb(11, 206, 4);
+}
+
+.fa-comments {
+    color: rgb(255, 152, 35);
+}
+
+.services-container h3 {
+    margin-bottom: 20px;
+}
+
+.services-container p {
+    line-height: 30px;
+}
+
+/*Prices and plans*/
+
+.princing-container {
+    padding-bottom: 5rem;
+    text-align: center;
+}
+
+.princing-container h2 {
+    font-size: 30px;
+    background-color: #2cdb00;
+    color: #300a42;
+    border-radius: 10px;
+}
+
+.princing-container p {
+    font-size: 20px;
+    background-color: #300a42;
+    color: #2cdb00;
+    border-radius: 5px;
+}
+
+.plans-container {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: 50px auto 0;
+}
+
+.plan {
+        flex:  1;
+        max-width: 275px;
+        margin: 0 20px;
+}
+
+.plan li {
+    list-style: none;
+    height: 50px;
+    line-height: 50px;
+    background-color: #e8e9ea;
+    color: #333;
+}
+
+.plan ul {
+  padding: 0;
+  border-radius: 5px;
+}
+
+.plan li {
+  list-style: none;
+  height: 50px;
+  line-height: 50px;
+  background-color: #e8e9ea;
+  color: #333;
+  border-radius: 5px;
+}
+
+.plan .price {
+    width: 120px;
+    height: 120px;
+    border-radius: 15px;
+    background-color: #333;
+    color: aqua;
+    text-align: center;
+    line-height: 120px;
+    margin: -30px auto 20px;
+    font-size: 18px;
+    position: relative;
+}
+
+.plan .plan-name {
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: bold;
+    color:#fff;
+    background-color: #202634;
+    padding: 50px 0;
+    border-radius: 10px;;
+    display: flex;                /* ativa o flexbox */
+    justify-content: center;      /* centraliza na horizontal */
+    align-items: center;
+}
+
+.plan .plan-btn {
+background-color: #2cc762;
+color: #fff;
+font-size: 24px;
+height: 75px;
+line-height: 75px;
+cursor: pointer;
+border-radius: 10px;
+}
+
+.plan .recommended {
+    background-color: #51ee32;
+    color: rgb(14, 139, 139);
+    border-radius: 10px;
+}
+
+/*search domain*/
+.searchdomain-container {
+    background-color: #38064e;
+    text-align: center;
+    padding: 5rem 0;
+}
+
+.searchdomain-container h2 {
+    color: #e8e9ea;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.searchdomain-container p {
+    color: #fff;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.searchdomain-container input {
+    display: block;
+    border:#2fe60b;
+    border-radius: 5px;
+    margin: 0 auto;
+}
+
+.searchdomain-container input[type="text"] {
+    width: 60%;
+    padding: 20px;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.searchdomain-container input[type="submit"] {
+    background-color: #12db00;
+    padding: 15px 30px;
+    color: #e8e9ea;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/*contact form*/
+.contact-container {
+    text-align: center;
+    padding: 5rem 0 2rem 0;
+}
+
+.contact-container h2 {
+    font-size: 36px;
+}
+
+.contact-container p {
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+.contact-container input, .contact-container textarea {
+    width: 200px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #5f1ab9;
+    margin: 0 10px 20px;
+}
+
+.contact-container textarea {
+    display: block;
+    margin: 0 auto 20px;
+    width: 470px;
+    height: 150px;
+}
+
+.contact-container input[type="submit"] {
+    display: block;
+    margin: 0 auto;
+    background-color: #17c500;
+    color: #330470;
+    cursor: pointer;
+}
+
+/* RESPONSIVIDADE*/
+
+/*small laptops a partir de 1100px*/
+
+@media (max-width: 1100px) {
+    .plans-container {
+        width: 95%;
+    }
+
+    .plan {
+        margin: 0 5px;
+    }
+}
+
+/* tablet 900px*/
+
+@media (max-width: 900px) {
+    .main-banner p {
+        padding: 0 6rem;
+    }
+
+    .searchdomain-container {
+        padding: 2rem 4rem;
+    }
+}
+
+/*celular*/
+
+@media (max-width: 576px) {
+
+html,body {
+    overflow-x: hidden;
+}
+
+.navbar-items li {
+    font-size: 12px;
+    margin-left: 10px;
+}
+
+.main-banner p {
+    padding: 0 2rem;
+}
+
+.services-container ul {
+    flex-direction: column;
+}
+
+.plans-container {
+flex-direction: column;
+width: 100%;
+padding: 0 2rem;
+}
+.plan {
+width: 100%;
+max-width: 100%;
+margin-bottom: 15px;
+}
+
+.searchdomain-container h2 {
+    font-size: 28px;
+}
+
+.searchdomain-container input[type="text"] {
+width: 100px;
+}
+
+.contact-container input,
+.contact-container textarea {
+width: 100%;
+margin: 10px 0;
+}
+
+}
